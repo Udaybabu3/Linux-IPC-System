@@ -1,0 +1,15 @@
+build/
+.vscode/
+.idea/
+*.o
+*.out
+*.exe
+benchmark
+message_queue_app
+shared_memory_app
+stress_test
+
+# Results
+benchmarks/results/throughput.txt
+benchmarks/results/latency.txt
+benchmarks/results/graphs.png
